@@ -4,7 +4,7 @@ export const thirdPartyCompanies = [
     name: "شركة ولاء للتأمين التعاوني",
     nameKey: "insurance.companies.walaa",
     logo: "/walaa.jpg",
-    price: 379.88,
+    price: 279.88,
     options: [
       { label: "تغطية الحوادث الشخصية للسائق ", labelKey: "insurance.options.driverPersonal", price: 50, checked: false },
       { label: "تغطية الحوادث الشخصية للركاب ", labelKey: "insurance.options.passengerPersonal", price: 270, checked: false },
